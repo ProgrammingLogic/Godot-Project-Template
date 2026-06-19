@@ -9,7 +9,7 @@ class_name Main extends Node
 
 func _ready() -> void:
 	EventBus.subscribe(QuitGameEvent.id, _on_quit_game_event)
-	await _load_game()
+	_load_game()
 
 
 ## Executed when the Main node exists the tree. Cleanup gracefully here.
@@ -20,7 +20,7 @@ func _exit_tree() -> void:
 ## Listen for input. By default, the "restart" event causes the game to restart for easy debugging.
 func _input(event: InputEvent) -> void:
 	if event.is_action_released("restart"):
-		await _load_game()
+		_load_game()
 
 
 ## Load anything required for the game to function here.

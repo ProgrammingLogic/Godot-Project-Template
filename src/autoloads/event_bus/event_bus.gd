@@ -38,7 +38,9 @@ func publish(event: Event) -> void:
 	assert(is_instance_valid(event))
 	assert(event.get("id"))
 
+	@warning_ignore("unsafe_property_access")
 	if not _subscribers.has(event.id): return
 
+	@warning_ignore("unsafe_property_access")
 	for subscriber: Callable in _subscribers[event.id]:
 		subscriber.call(event)

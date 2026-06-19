@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://fplkd15ceumt"]
+
+[ext_resource type="Script" uid="uid://xlustv1q4ite" path="res://src/main/main.gd" id="1_3eh75"]
+
+[node name="Main" type="Node" unique_id=787592072]
+process_mode = 3
+script = ExtResource("1_3eh75")
+
+[node name="Systems" type="Node" parent="." unique_id=915063937]
+
+[node name="WorldRoot" type="Node2D" parent="." unique_id=922075997]
+process_mode = 1
+
+[node name="HudLayer" type="CanvasLayer" parent="." unique_id=538711565]
+layer = 10
+
+[node name="HudRoot" type="Control" parent="HudLayer" unique_id=465017892]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PauseLayer" type="CanvasLayer" parent="." unique_id=1110099721]
+process_mode = 2
+layer = 20
+
+[node name="PauseRoot" type="Control" parent="PauseLayer" unique_id=23815246]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TransitionLayer" type="CanvasLayer" parent="." unique_id=868470684]
+layer = 100
+
+[node name="TransitionRoot" type="Control" parent="TransitionLayer" unique_id=1026949265]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="DebugLayer" type="CanvasLayer" parent="." unique_id=773392776]
+layer = 100
+
+[node name="DebugRoot" type="Control" parent="DebugLayer" unique_id=1338902078]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
